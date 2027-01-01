@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- System-dark launch window for the default theme. Explicit Light/Dark styles stay fixed. -->
+    <style name="Theme.NutriTrackAI" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/nutritrack_window_background_dark</item>
+        <item name="android:colorBackground">@color/nutritrack_window_background_dark</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

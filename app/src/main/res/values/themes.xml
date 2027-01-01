@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Default launch theme: follows the system light/dark setting. -->
+    <style name="Theme.NutriTrackAI" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/nutritrack_window_background</item>
+        <item name="android:colorBackground">@color/nutritrack_window_background</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+
+    <!-- Explicit light launch theme used when the user chooses Light against a dark system. -->
+    <style name="Theme.NutriTrackAI.Light" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/nutritrack_window_background</item>
+        <item name="android:colorBackground">@color/nutritrack_window_background</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+
+    <!-- Explicit dark launch theme used when the user chooses Dark against a light system. -->
+    <style name="Theme.NutriTrackAI.Dark" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/nutritrack_window_background_dark</item>
+        <item name="android:colorBackground">@color/nutritrack_window_background_dark</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>
